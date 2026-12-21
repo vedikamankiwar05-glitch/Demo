@@ -1,0 +1,28 @@
+#area of circle
+
+'''radius=float(input("enter any value"))
+pi=3.14
+area=pi*radius*radius
+print("area of circle=", area)
+
+
+#area of square
+
+a=eval(input("enter any value"))
+area=a* a
+print("area", area)'''
+#area of Rectangle
+'''L= eval(input("enter any value"))
+B= eval(input("enter any value"))
+area = L * B
+print("area", area)'''
+#area of triangle
+
+b= eval(input("enter any value"))
+h = eval(input("enter any value"))
+area= 0.5 * b * h
+print("area", area)
+
+
+
+
