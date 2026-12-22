@@ -30,7 +30,7 @@ else:
 
 
 
-age=int(input("enter any value of age"))
+'''age=int(input("enter any value of age"))
 if age<=5:
     {
     print("Child")
@@ -52,9 +52,9 @@ elif age<=50:
         print("Adult")
     }
 else:
-    print("Old")
+    print("Old")'''
     
-'''Days=int(input("enter any value"))
+Days=int(input("enter any value"))
 if Days==1:
     {
         print("Monday")
@@ -84,7 +84,7 @@ elif Days==7:
         print("Sunday")
     }
 else:
-    print("invalid number")'''
+    print("invalid number")
     
     
     
