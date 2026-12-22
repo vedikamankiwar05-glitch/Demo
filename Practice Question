@@ -45,6 +45,7 @@ while True:
     elif choice==3:
         print("\nThank you!")
         break
+    
     else:
         print("\nInvalid Choice!") 
         
