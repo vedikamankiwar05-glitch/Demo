@@ -27,7 +27,7 @@ while True:
         print("Percentage:", percentage,"%")
         
         if(m1 >=35 and m2>=35 and m3>=35 
-           and m4>=35 and m5>=35 and m6>=35):
+           and m4>=35 and m5>=35 and m6>=35):   
             
             print("Result:PASS")
             
