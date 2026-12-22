@@ -1,4 +1,4 @@
-'''num=int(input("enter any number"))
+num=int(input("enter any number"))
 if num>=35:
     if num>=90:
         {
@@ -25,7 +25,7 @@ if num>=35:
         print("Grade F")
         }
 else:
-    print("Fail")'''
+    print("Fail")
     
 
 
@@ -52,7 +52,7 @@ elif age<=50:
         print("Adult")
     }
 else:
-    print("Old")'''
+    print("Old")
     
 Days=int(input("enter any value"))
 if Days==1:
@@ -84,7 +84,7 @@ elif Days==7:
         print("Sunday")
     }
 else:
-    print("invalid number")
+    print("invalid number")'''
     
     
     
