@@ -1,4 +1,4 @@
-num=int(input("enter any number"))
+'''num=int(input("enter any number"))
 if num>=35:
     if num>=90:
         {
@@ -25,7 +25,7 @@ if num>=35:
         print("Grade F")
         }
 else:
-    print("Fail")
+    print("Fail")'''
     
 
 
