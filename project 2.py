@@ -17,9 +17,52 @@ while True:
     elif choice==2:
         amount= float(input("Enter deposit amount:"))
         
-    if amount> 0:
+        if amount> 0:
          balance = balance + amount
          print("Money Deposited Successfully")
+        else:
+            print("invalid amount!")
+    elif choice ==3:
+        amount= float(input("enter deposit amount"))
+        
+        if amount > 0 and amount<= balance:
+         balance= balance -amount
+         print("Money withdrawn Successfully!")
+        else:
+            print("insufficient Balance or Invalid Amount")
+    elif choice==4:
+        print("Thank you for using our bank")
+        break
+    
+    else:
+        print("Invalid Choice")
+        
+    
+        
+        
+        
+        
+     
+        
+        
+
+
+        
+    
+        
+    
+
+        
+        
+        
+        
+        
+        
+    
+        
+        
+        
+
 
         
     
